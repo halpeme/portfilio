@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David's Projects</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>David's Projects</h1>
+      <p class="subtitle">A collection of things I've built</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="projects-grid" id="projects-grid">
+
+      <!-- GAME -->
+      <article class="card" data-tags="web game">
+        <div class="card-preview game-preview">
+          <img src="assets/game-preview.png" alt="Retro VGA Adventure Game" />
+          <div class="card-overlay">
+            <!-- TODO: Replace href with live Vercel URL for GAME once deployed -->
+            <a href="#" class="btn btn-primary" target="_blank" rel="noopener">Play Now</a>
+          </div>
+        </div>
+        <div class="card-body">
+          <h2>Retro VGA Adventure</h2>
+          <p>A browser-based retro adventure game with VGA-era aesthetics. Explore, talk to characters, and uncover the story.</p>
+          <div class="tags">
+            <span class="tag">TypeScript</span>
+            <span class="tag">Phaser 3</span>
+            <span class="tag">React</span>
+          </div>
+          <div class="card-links">
+            <!-- TODO: Replace href with live Vercel URL for GAME once deployed -->
+            <a href="#" class="btn btn-primary" target="_blank" rel="noopener">Play Now</a>
+            <a href="https://github.com/halpeme/GAME" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Dancing Icon Web -->
+      <article class="card" data-tags="web interactive">
+        <div class="card-preview dancing-preview">
+          <img src="assets/dancing-preview.webp" alt="Dancing Icon Stage" />
+          <div class="card-overlay">
+            <!-- TODO: Replace href with live Render.com URL for dancing-icon-web once deployed -->
+            <a href="#" class="btn btn-primary" target="_blank" rel="noopener">Try It</a>
+          </div>
+        </div>
+        <div class="card-body">
+          <h2>Dancing Icon Stage</h2>
+          <p>Point your phone at the QR code, upload a photo, and watch your cutout dance on the big screen in real-time. Built for parties and events.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Flask</span>
+            <span class="tag">AI</span>
+          </div>
+          <div class="card-links">
+            <!-- TODO: Replace href with live Render.com URL for dancing-icon-web once deployed -->
+            <a href="#" class="btn btn-primary" target="_blank" rel="noopener">Try It</a>
+            <a href="https://github.com/halpeme/dancing-icon-web" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Remote Mouse -->
+      <article class="card" data-tags="desktop tool">
+        <div class="card-preview remote-preview">
+          <img src="assets/remote-preview.png" alt="Remote Mouse" />
+          <div class="card-overlay">
+            <a href="https://github.com/halpeme/remote-mouse/releases" class="btn btn-primary" target="_blank" rel="noopener">Download</a>
+          </div>
+        </div>
+        <div class="card-body">
+          <h2>Remote Mouse</h2>
+          <p>Control your Windows PC from your phone over WiFi. Supports touch gestures, scrolling, media controls, volume, and keyboard input.</p>
+          <div class="tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">Windows</span>
+            <span class="tag">WiFi</span>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/halpeme/remote-mouse/releases" class="btn btn-primary" target="_blank" rel="noopener">Download .exe</a>
+            <a href="https://github.com/halpeme/remote-mouse" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>Built by David · <a href="https://github.com/halpeme" target="_blank" rel="noopener">github.com/halpeme</a></p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
